@@ -1,0 +1,11 @@
+[Unit]
+Description=GPU power limit
+After=default.target
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/nvidia-smi -pl 250
+RemainAfterExit=true
+
+[Install]
+WantedBy=default.target
